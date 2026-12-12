@@ -2,6 +2,10 @@
 
 # Laravel Rust Review Rateable
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-review-rateable?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-review-rateable/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-review-rateable/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-review-rateable/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-review-rateable?style=flat-square)](LICENSE.md)
+
 Reviews with ratings on several criteria for any model of a [Laravel for Rust](https://laravel.com/rust/docs) app: a review per user with a text, a department, a recommendation and an approval flag, one rating per criterion, and averages per criterion, department or overall.
 
 A Rust take on [codebyray/laravel-review-rateable](https://github.com/codebyray/laravel-review-rateable), the base of [filament-review-rateable](https://github.com/jeffersongoncalves/filament-review-rateable). Same design as [laravel-go-review-rateable](https://github.com/jeffersongoncalves/laravel-go-review-rateable).
