@@ -1,0 +1,19 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-review-rateable"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Reviews with ratings on several criteria for any model in Laravel for Rust: departments, approval, averages per criterion and rating distribution"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-review-rateable"
+keywords = ["laravel", "reviews", "ratings", "rating"]
+
+[lib]
+name = "laravel_rust_review_rateable"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
